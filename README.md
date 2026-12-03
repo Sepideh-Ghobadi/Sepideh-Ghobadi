@@ -1,16 +1,65 @@
-## Hi there 👋
+👋 Hi, I'm Sepideh Ghobadi
 
-<!--
-**Sepideh-Ghobadi/Sepideh-Ghobadi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc Artificial Intelligence Student | Software Engineering Graduate
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Software Engineering graduate and currently a Master's student in Artificial Intelligence. I'm interested in Artificial Intelligence, Computer Vision, and Deep Learning, and I enjoy developing practical projects and exploring new technologies.
+
+---
+
+🎓 Education
+
+- B.Sc. in Software Engineering
+- M.Sc. Student in Artificial Intelligence
+
+💻 Technical Skills
+
+- Programming Languages: Python, HTML, CSS, JavaScript
+- Libraries: NumPy, OpenCV
+- AI & Computer Vision: Deep Learning, Image Processing
+- Tools: Git, GitHub, Visual Studio
+- Web Development: WordPress, Elementor
+
+🔬 Research Interests
+
+- Computer Vision
+- Deep Learning
+- Image Processing
+- RGB Image Analysis
+- Agricultural Pest Detection and Classification
+
+🚀 Featured Projects
+
+Agricultural Pest Detection Using RGB Images
+
+A research project focused on detecting and classifying agricultural pests using RGB images and computer vision techniques.
+
+- Technologies: Python, OpenCV, Deep Learning
+- Repository: [Add project link here]
+
+Other Projects
+
+Explore my other programming and learning projects:
+
+"View My GitHub Repositories" (https://github.com/Sepideh-Ghobadi?tab=repositories)
+
+🌱 Currently Learning
+
+- Advanced Python Programming
+- Deep Learning
+- Computer Vision
+- Image Processing
+- Machine Learning
+
+📫 Contact
+
+- GitHub: "Sepideh-Ghobadi" (https://github.com/Sepideh-Ghobadi)
+
+---
+
+Learning, researching, and building new things every day.
+
+GitHub (https://github.com/Sepideh-Ghobadi?tab=repositories)
+Sepideh-Ghobadi - Repositories
+M.Sc. Artificial Intelligence Student | Interested in Deep Learning, Computer Vision & Machine Learning - Sepideh-Ghobadi

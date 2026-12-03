@@ -4,32 +4,44 @@
 💻 B.Sc. in Software Engineering
 
 ## About Me
-I am an Artificial Intelligence student interested in developing practical solutions using machine learning and deep learning.
+I am an Artificial Intelligence student with a background in Software Engineering. I am interested in developing practical AI solutions and exploring computer vision applications.
 
-## Research Interests
-- Computer Vision
-- Deep Learning
-- Image Processing
-- Agricultural Pest Detection using RGB Images
+## Education
+- M.Sc. in Artificial Intelligence (In Progress)
+- B.Sc. in Software Engineering
 
 ## Technical Skills
-- Python
-- NumPy
-- OpenCV
-- Git & GitHub
+- Programming: Python
+- Libraries: NumPy, OpenCV
+- Tools: Git, GitHub
 
-## Current Research Project
-Agricultural Pest Detection and Classification Using RGB Images
+## Research Interests
+- Artificial Intelligence
+- Deep Learning
+- Computer Vision
+- Image Processing
+- Agricultural Pest Detection
 
-Exploring deep learning approaches for detecting and classifying agricultural pests from RGB images.
+## Featured Projects
 
-## GitHub Projects
-- Agricultural Pest Detection (RGB)
-- AI Learning Journey
+### Agricultural Pest Detection Using RGB Images
+Research project focused on detecting and classifying agricultural pests using RGB images and deep learning.
+
+[View Project](https://github.com/Sepideh-Ghobadi/agricultural-pest-detection-rgb)
+
+### AI Learning Journey
+A collection of practical exercises and implementations while learning Artificial Intelligence.
+
+[View Repository](https://github.com/Sepideh-Ghobadi/AI-Learning-Journey)
+
+## Currently Learning
+- Deep Learning
+- Computer Vision
+- Machine Learning
 
 ## Contact
 GitHub: [Sepideh-Ghobadi](https://github.com/Sepideh-Ghobadi)
 
-GitHub (https://github.com/Sepideh-Ghobadi)
-Sepideh-Ghobadi - Overview
-M.Sc. Artificial Intelligence Student | Interested in Deep Learning, Computer Vision & Machine Learning - Sepideh-Ghobadi
+GitHub (https://github.com/Sepideh-Ghobadi/agricultural-pest-detection-rgb)
+GitHub - Sepideh-Ghobadi/agricultural-pest-detection-rgb: Agricultural Pest Identification and Classification Using RGB Images and Deep Learning.
+Agricultural Pest Identification and Classification Using RGB Images and Deep Learning. - Sepideh-Ghobadi/agricultural-pest-detection-rgb

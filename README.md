@@ -53,6 +53,25 @@ Explore my other programming and learning projects:
 - Machine Learning
 
 📫 Contact
+## 🚀 Featured Projects
+
+### AI Learning Journey
+
+A personal repository documenting my learning journey in Artificial Intelligence and Python programming.
+
+[View Project](https://github.com/Sepideh-Ghobadi/AI-Learning-Journey)
+
+### Agricultural Pest Detection Using RGB Images
+
+Research interest focused on detecting and classifying agricultural pests using RGB images and Computer Vision.
+
+*Project under development.*
+
+---
+
+GitHub (https://github.com/Sepideh-Ghobadi/AI-Learning-Journey)
+GitHub - Sepideh-Ghobadi/ai-learning-journey: My journey in Artificial Intelligence and computer vision
+My journey in Artificial Intelligence and computer vision - Sepideh-Ghobadi/ai-learning-journey
 
 - GitHub: "Sepideh-Ghobadi" (https://github.com/Sepideh-Ghobadi)
 

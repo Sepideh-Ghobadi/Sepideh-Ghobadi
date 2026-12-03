@@ -1,84 +1,79 @@
-👋 Hi, I'm Sepideh Ghobadi
+# 👋 Hi, I'm Sepideh Ghobadi
 
-MSc Artificial Intelligence Student | Software Engineering Graduate
+### MSc Artificial Intelligence Student | Software Engineering Graduate
 
 Welcome to my GitHub profile!
 
-I'm a Software Engineering graduate and currently a Master's student in Artificial Intelligence. I'm interested in Artificial Intelligence, Computer Vision, and Deep Learning, and I enjoy developing practical projects and exploring new technologies.
+I hold a Bachelor's degree in Software Engineering and I am currently pursuing a Master's degree in Artificial Intelligence.
+
+I am interested in Artificial Intelligence, Computer Vision, and Deep Learning. I enjoy learning new technologies, developing Python projects, and exploring practical applications of AI.
 
 ---
 
-🎓 Education
+## 🎓 Education
 
 - B.Sc. in Software Engineering
 - M.Sc. Student in Artificial Intelligence
 
-💻 Technical Skills
+## 💻 Technical Skills
 
-- Programming Languages: Python, HTML, CSS, JavaScript
-- Libraries: NumPy, OpenCV
-- AI & Computer Vision: Deep Learning, Image Processing
+- Programming: Python, HTML, CSS, JavaScript
+- Python Libraries: NumPy, OpenCV
 - Tools: Git, GitHub, Visual Studio
 - Web Development: WordPress, Elementor
 
-🔬 Research Interests
+## 🔬 Research Interests
 
+- Artificial Intelligence
 - Computer Vision
 - Deep Learning
 - Image Processing
 - RGB Image Analysis
 - Agricultural Pest Detection and Classification
 
-🚀 Featured Projects
+## 🚀 Featured Projects
 
-Agricultural Pest Detection Using RGB Images
+### 1. AI Learning Journey
 
-A research project focused on detecting and classifying agricultural pests using RGB images and computer vision techniques.
+A beginner-level Python project developed to practice programming fundamentals through an agricultural pest information system.
 
-- Technologies: Python, OpenCV, Deep Learning
-- Repository: [Add project link here]
+Technologies: Python
 
-Other Projects
+[View Repository](https://github.com/Sepideh-Ghobadi/AI-Learning-Journey)
 
-Explore my other programming and learning projects:
+### 2. Agricultural Pest Detection Using RGB Images
 
-"View My GitHub Repositories" (https://github.com/Sepideh-Ghobadi?tab=repositories)
+An ongoing research project focused on agricultural pest identification and classification using RGB images and deep learning techniques.
 
-🌱 Currently Learning
+Status: Under Development
 
-- Advanced Python Programming
+[View Repository](https://github.com/Sepideh-Ghobadi/agricultural-pest-detection-rgb)
+
+## 📚 Forked Repositories & Learning Resources
+
+These repositories are forks of projects developed by other contributors and are used for learning and research exploration.
+
+- [IP102 Dataset](https://github.com/Sepideh-Ghobadi/IP102)
+- [PestDetection](https://github.com/Sepideh-Ghobadi/PestDetection)
+- [Yellow Sticky Traps Dataset](https://github.com/Sepideh-Ghobadi/yellow-sticky-traps-dataset)
+
+## 🌱 Currently Learning
+
+- Python Programming
+- Machine Learning
 - Deep Learning
 - Computer Vision
 - Image Processing
-- Machine Learning
+- Git and GitHub
 
-📫 Contact
-## 🚀 Featured Projects
+## 📫 Contact
 
-### AI Learning Journey
-
-A personal repository documenting my learning journey in Artificial Intelligence and Python programming.
-
-[View Project](https://github.com/Sepideh-Ghobadi/AI-Learning-Journey)
-
-### Agricultural Pest Detection Using RGB Images
-
-Research interest focused on detecting and classifying agricultural pests using RGB images and Computer Vision.
-
-*Project under development.*
+- GitHub: [Sepideh-Ghobadi](https://github.com/Sepideh-Ghobadi)
 
 ---
+
+*Always learning, exploring, and building new things.*
 
 GitHub (https://github.com/Sepideh-Ghobadi/AI-Learning-Journey)
 GitHub - Sepideh-Ghobadi/ai-learning-journey: My journey in Artificial Intelligence and computer vision
 My journey in Artificial Intelligence and computer vision - Sepideh-Ghobadi/ai-learning-journey
-
-- GitHub: "Sepideh-Ghobadi" (https://github.com/Sepideh-Ghobadi)
-
----
-
-Learning, researching, and building new things every day.
-
-GitHub (https://github.com/Sepideh-Ghobadi?tab=repositories)
-Sepideh-Ghobadi - Repositories
-M.Sc. Artificial Intelligence Student | Interested in Deep Learning, Computer Vision & Machine Learning - Sepideh-Ghobadi
